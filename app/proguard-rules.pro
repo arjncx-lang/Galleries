@@ -1,0 +1,1 @@
+# Galleries ProGuard rules
