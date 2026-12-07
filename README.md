@@ -55,3 +55,13 @@ Stock galleries and Google Photos constantly push cloud backups, hide or compres
   ./gradlew assembleRelease
   ```
   Requires Android SDK 35 (`minSdk 29`), Java 17+.
+
+
+---
+
+## FAQ
+
+- **Is Galleries an offline Android photo gallery without ads or cloud backups?**
+  Yes. Galleries runs 100% offline with zero ads, zero tracking, and zero cloud sync prompts.
+- **Which image formats does Galleries support?**
+  Galleries decodes `.dng` RAW, `.jpg`/`.jpeg`, `.png`, `.webp` (static and animated), `.heic`/`.heif`, `.avif`, `.gif` (auto-playing), and `.bmp` at full sharpness using Android `ImageDecoder` up to `3840px`.
