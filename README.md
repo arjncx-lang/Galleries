@@ -29,7 +29,7 @@ Stock galleries and Google Photos constantly push cloud backups, hide or compres
 ## Screenshot
 
 <p align="center">
-  <img src="assets/screenshot.png" width="320" alt="Galleries Screenshot" />
+  <img src="assets/screenshot.png?v=2" width="320" alt="Galleries Screenshot" />
 </p>
 
 ---
